@@ -1,0 +1,7 @@
+{
+  "name": "job-hunt",
+  "version": "0.1.0",
+  "description": "Finds jobs, checks the match against your resume, and drafts honest tailored resumes for review",
+  "author": { "name": "Harmanjit Randhawa" },
+  "license": "MIT"
+}

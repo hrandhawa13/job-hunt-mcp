@@ -1,0 +1,5 @@
+node_modules/
+evals/results/
+drafts/
+*.tgz
+.DS_Store

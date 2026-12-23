@@ -1,0 +1,6 @@
+{
+  "name": "job-hunt-mcp",
+  "owner": { "name": "Harmanjit Randhawa" },
+  "metadata": { "description": "A job hunt plugin for Claude Code" },
+  "plugins": [{ "name": "job-hunt", "source": "./", "description": "Finds jobs, checks the match against your resume, and drafts honest tailored resumes for review" }]
+}

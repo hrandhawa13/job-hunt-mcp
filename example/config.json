@@ -1,0 +1,11 @@
+{
+  "threshold": 80,
+  "titles": ["software engineer", "software developer", "backend engineer", "tech lead", "engineering manager"],
+  "exclude_titles": ["intern", "junior", "principal", "director"],
+  "locations": ["canada", "vancouver", "british columbia"],
+  "sources": {
+    "greenhouse": ["gitlab", "affirm"],
+    "lever": ["achievers"],
+    "ashby": ["1password", "jobber"]
+  }
+}

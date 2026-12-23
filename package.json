@@ -1,0 +1,40 @@
+{
+  "name": "job-hunt-mcp",
+  "version": "0.1.0",
+  "description": "MCP server and Claude Code plugin that finds jobs, checks the match against your resume, and drafts honest tailored resumes",
+  "type": "module",
+  "license": "MIT",
+  "author": "Harmanjit Randhawa",
+  "bin": {
+    "job-hunt-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "skills",
+    "example",
+    ".claude-plugin",
+    ".mcp.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "node build.mjs",
+    "test": "vitest run",
+    "eval": "python3 evals/run.py",
+    "prepack": "npm run typecheck && npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "esbuild": "^0.28.2",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  }
+}
