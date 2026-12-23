@@ -3,7 +3,6 @@
   "version": "0.1.0",
   "description": "MCP server and Claude Code plugin that finds jobs, checks the match against your resume, and drafts honest tailored resumes",
   "type": "module",
-  "license": "MIT",
   "author": "Harmanjit Randhawa",
   "bin": {
     "job-hunt-mcp": "dist/index.js"
@@ -14,8 +13,7 @@
     "example",
     ".claude-plugin",
     ".mcp.json",
-    "README.md",
-    "LICENSE"
+    "README.md"
   ],
   "engines": {
     "node": ">=22"

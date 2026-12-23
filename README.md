@@ -96,7 +96,3 @@ Result from December 23, 2026, on Claude Haiku with 3 runs per case:
 In 4 of the 15 runs, the server refused a first draft and the model corrected it. One of those drafts claimed "99%+ uptime", which the resume never mentions. Some refusals were stricter than needed, such as "2 junior developers" where the resume says "two".
 
 This is a small set with one sample resume. It catches regressions. It does not measure how well scores predict interviews.
-
-## License
-
-MIT
